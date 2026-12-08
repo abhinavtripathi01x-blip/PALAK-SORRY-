@@ -142,7 +142,7 @@ const $ = s => document.querySelector(s);
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* Music: plays music.mp3 if you add one, otherwise a soft built-in melody */
-const song = new Audio('music.mp3');
+const song = new Audio('palak-song.mp3');
 song.loop = true;
 let playing = false, ctx, timer, step = 0;
 const chords = [[262,330,392,494],[220,262,330,392],[175,220,262,330],[196,247,294,330]];
