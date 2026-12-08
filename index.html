@@ -174,7 +174,8 @@ function setMusic(on){
   $('#music').textContent = on ? '🎵 Music on' : '🔇 Music off';
   $('#music').setAttribute('aria-pressed', on);
 }
-$('#music').onclick = () => setMusic(!playing);
+$('#music').onclick = () => setMusic(!playing);song.play().then(() => { playing = true; $('#music').textContent = '🎵 Music on'; }).catch(() => {});
+$('#intro').onclick = e => { if (!e.target.closest('.envelope')) $('.envelope').click(); };
 
 /* Opening animation */
 $('.envelope').onclick = function(){
